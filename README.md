@@ -100,7 +100,7 @@ Install the following libraries via the Arduino Library Manager:
 | :--- | :--- | :--- |
 | **Abdul Moiz Bari** | Project Lead, Hardware Integration & Embedded Programming | Circuit prototyping, power stage assembly (Li-ion/TP4056/MT3608), and core ESP32 sensor integration firmware. |
 | **Hassan Hayat** | Hardware Design & Prototyping | Veroboard layout, component soldering, tactile switch/display wiring, and physical circuit assembly. |
-| **Basil Ahmed** | Firmware Development & UI Programming | Sensor fusion filtering, OLED artificial horizon/telemetry rendering, and button state-machine logic. |
+| **Basil Ahmed** | Recording & Asset Procurement | Recording in-depth videos for project submission and procurement of components. |
 | **Muhammad** | Repository & Documentation | GitHub repository architecture, technical documentation, BOM verification, and system testing coordination. |
 
 - **Course:** [Electric Circuit Analysis - EE101] – [Air University Islamabad](https://au.edu.pk/)
