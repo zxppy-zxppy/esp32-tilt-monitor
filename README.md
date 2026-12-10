@@ -1,4 +1,4 @@
-# 🚗 AutoLevel: ESP32 Car Tilt, Compass & Altitude Monitor
+# 🚗 AutoLevel: ESP32 Car Tilt Inclinometer
 
 ![Project Status](https://img.shields.io/badge/Status-In%20Development-yellow)
 ![Platform](https://img.shields.io/badge/Platform-ESP32-blue)
